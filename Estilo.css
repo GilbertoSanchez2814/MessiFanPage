@@ -1,0 +1,584 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ddd;
+}
+
+header {
+  background-color: #000;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.Messinom {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  color: white;
+  font-size: 40px;
+  text-align: left;
+  z-index: 1;
+}
+
+.Messinom .linea1,
+.Messinom .linea2 {
+  display: block;
+  width: fit-content;
+  padding: 5px 20px;
+  font-weight: bold;
+  font-size: 40px;
+  margin-bottom: 8px;
+  background-color: rgba(0, 255, 255, 0.7);
+}
+
+.contenido {
+  display: flex;
+  align-items: center;
+  background-color: #ddd;
+  color: #333;
+  padding: 60px 30px 30px 30px;
+  min-height: 300px;
+  position: relative;
+}
+
+.messi-flotante {
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+}
+
+.messi-flotante img {
+  height: 350px;
+  object-fit: contain;
+}
+
+.text-content {
+  margin-left: auto;
+  width: 70%;
+  padding-left: 30px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.hero-titulo {
+  text-align: center;
+  background-color: #000;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  padding: 20px 0;
+  letter-spacing: 2px;
+  border-bottom: 3px solid cyan;
+}
+
+.hero-titulo span {
+  display: inline-block;
+  border-top: 2px solid cyan;
+  border-bottom: 2px solid cyan;
+  padding: 10px 20px;
+}
+
+.bioMessi {
+  position: relative;
+  text-align: left;
+  color: white;
+}
+
+.bioMessi img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.bioMessi h1 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 30px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 20px;
+  border-left: 5px solid cyan;
+}
+
+.bioMessi span {
+  color: cyan;
+  font-weight: bold;
+}
+
+.bio-section {
+  display: flex;
+  background-color: #333;
+  color: white;
+  padding: 40px 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.bio-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.bio-text {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.bio-text h2 {
+  background-color: #555;
+  padding: 10px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-transform: upper}
+
+  .bio-section img {
+  max-height: 250px;
+  width: auto;
+  object-fit: cover;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #000;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.messiestad {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.messiestad img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.estad-titulo {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 28px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 20px;
+  border-left: 5px solid cyan;
+  font-weight: bold;
+  color: white;
+}
+
+.estad-titulo span {
+  color: cyan;
+  font-size: 14px;
+}
+
+.estad-bloque {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #222;
+  color: white;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.estad-bloque:nth-child(even) {
+  background-color: #111;
+}
+
+.estad-datos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  max-width: 400px;
+}
+
+.estad-datos h2 {
+  background-color: #444;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.estad-datos .dato {
+  background-color: #333;
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.estad-datos .dato:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+.estad-datos .dato span {
+  background-color: rgba(255,255,255,0.1);
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+}
+
+
+.estad-img {
+  flex: 1;
+  max-width: 300px;
+  text-align: center;
+}
+
+.estad-img img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.estad-img img:hover {
+  transform: scale(1.05);
+}
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.messiestad {
+  position: relative;
+  text-align: center;
+}
+
+.messiestad img {
+  width: 100%;
+  display: block;
+}
+
+.estad-titulo {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.bio-section > img {
+  max-height: 350px;
+  width: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.bio-section.reverse {
+  flex-direction: row-reverse;
+  background-color: black;
+}
+
+
+.bio-section > img:hover {
+  transform: scale(1.05); /
+}
+
+
+.bio-text.trofeos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 500px;
+}
+
+.bio-text.trofeos h2 {
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  color: cyan;
+  margin: 0 0 20px 0;
+}
+
+.trofeo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  text-align: center;
+}
+
+.trofeo img {
+  width: 60px;
+}
+
+.trofeo p {
+  margin-top: 8px;
+  font-size: 13px;
+  color: white;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  border-top: 3px solid cyan;
+}
+
+footer p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+footer .social-icons {
+  margin-top: 10px;
+}
+
+footer .social-icons a {
+  margin: 0 10px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+footer .social-icons a img {
+  width: 40px; 
+  height: 40px;
+}
+
+footer .social-icons a:hover img {
+  transform: scale(1.2); 
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: rgb(0, 247, 255);
+  transform: scale(1.1); 
+}
+
+/* Menú hamburguesa */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    margin: 10px 0;
+  }
+}
+
+
+
+@media (max-width: 1024px) {
+
+  .contenido {
+    flex-direction: column;
+    padding: 40px 20px 20px 20px;
+  }
+
+  .text-content {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .messi-flotante {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+  }
+
+  .messi-flotante img {
+    height: 250px;
+  }
+
+  .hero-titulo {
+    font-size: 28px;
+  }
+
+  .hero-titulo span {
+    font-size: 24px;
+    padding: 8px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .contenido {
+    padding: 30px 15px;
+  }
+
+  .messi-flotante img {
+    height: 180px;
+  }
+
+  .text-content {
+    width: 90%;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero-titulo {
+    font-size: 24px;
+  }
+
+  .hero-titulo span {
+    font-size: 20px;
+    padding: 6px 10px;
+  }
+}
+
+@media (min-width: 1025px) {
+
+  .contenido {
+    flex-direction: row;
+  }
+
+  .text-content {
+    width: 70%;
+    padding-left: 30px;
+    text-align: justify;
+  }
+
+  .messi-flotante img {
+    height: 350px;
+  }
+
+  .hero-titulo {
+    font-size: 36px;
+  }
+
+  .hero-titulo span {
+    font-size: 36px;
+    padding: 10px 20px;
+  }
+}
+
+

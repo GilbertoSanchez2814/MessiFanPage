@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lionel Messi | Página Oficial</title>
+  <link rel="icon" type="image/png" href="img/messilogo.png">
+  <meta name="description" content="Página dedicada a Lionel Messi: biografía, estadísticas, logros y momentos destacados del mejor futbolista del mundo.">
+  <meta name="keywords" content="Lionel Messi, Messi, fútbol, biografía, estadísticas, logros, goles, asistencias, Inter Miami, PSG, Barcelona">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="img/messi-logo-01.png" alt="Logo Messi" height="40">
+    </div>
+
+    <!-- Botón hamburguesa para móvil -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="menu">
+      <a href="index.html">INICIO</a>
+      <a href="biografia.html">BIOGRAFÍA</a>
+      <a href="estadistica.html">ESTADÍSTICAS</a>
+      <a href="logros.html">LOGROS</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="img/imagen1.jpg" alt="Messi de espaldas">
+  </section>
+
+  <section class="hero-titulo">
+    <span>LIONEL MESSI</span>
+  </section>
+
+  <section class="contenido">
+    <div class="messi-flotante">
+      <img src="img/imagen2.png" alt="Messi Inter Miami">
+    </div>
+    <div class="text-content">
+      <p>
+        Bienvenido a nuestra página dedicada a Lionel Messi, el genio del fútbol que ha conquistado al mundo con su talento, humildad y pasión por el juego. Aquí encontrarás su historia, logros, momentos inolvidables y todo lo que hace de Messi mucho más que un futbolista: una verdadera leyenda.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lionel Messi Fanpage. Todos los derechos reservados.</p>
+    <p>Sígue a Lionel Messi en:
+      <div class="social-icons">
+        <a href="https://www.instagram.com/leomessi/" target="_blank">
+          <img src="img/igblanc.png" alt="Instagram">
+        </a>
+        <a href="https://x.com/leomessisite?lang=es" target="_blank">
+          <img src="img/twitterxblan.png" alt="Twitter">
+        </a>
+      </div>
+    </p>
+  </footer>
+
+  
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const menu = document.getElementById("menu");
+
+    hamburger.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
